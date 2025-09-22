@@ -1,0 +1,228 @@
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Bb]in*/
+[Oo]bj/
+[Oo]bj*/
+[Ll]og/
+[Ll]ogs/
+
+# Rider / JetBrains
+.idea/
+.idea_modules/
+.idea/caches/
+.idea/dictionaries/
+.idea/httpRequests/
+.idea/libraries/
+.idea/modules.xml
+.idea/runConfigurations.xml
+.idea/shelf/
+.idea/sqlDataSources.xml
+.idea/tasks.xml
+.idea/usage.statistics.xml
+.idea/webServers.xml
+.idea/workspace.xml
+.idea/workspace.xml.*
+*.sln.iml
+*.ipr
+*.iws
+riderModule.iml
+.fleet/
+_ReSharper.Caches/
+_ReSharper*/
+*.DotSettings.user
+*.[Rr]e[Ss]harper
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.userprefs
+*.sln.docstates
+*.vcxproj.filters
+
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+# Build tooling
+.nuget/
+.project.lock.json
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# NuGet
+*.nupkg
+*.snupkg
+**/[Pp]ackages/*
+!**/[Pp]ackages/build/
+!**/[Pp]ackages/repositories.config
+# NuGet v3 project.json files produces more ignorable files
+*.nuget.props
+*.nuget.targets
+
+# Microsoft Visual Studio cache files
+*.dbmdl
+*.bak
+*.backup
+*.BLOB
+*.cache
+*.pdb
+*.pdl
+*.tmp
+*.svclog
+*.scc
+
+# ASP.NET Scaffolding
+ScaffoldingReadMe.txt
+
+# StyleCop
+StyleCopReport.xml
+
+# Files built by Visual Studio
+*_i.c
+*_p.c
+*_h.h
+*.ilk
+*.meta
+*.obj
+*.iobj
+*.pch
+*.ipdb
+*.pgc
+*.pgd
+*.rsp
+*.sbr
+*.tlh
+*.tli
+*.tmp_proj
+*_wpftmp.csproj
+backup*/
+UpgradeLog*.XML
+UpgradeLog*.htm
+ServiceFabricBackup/
+FakesAssemblies/
+
+# SQL Server files
+*.mdf
+*.ldf
+*.ndf
+
+# Docker
+Dockerfile.*
+*.dockerfile
+**/.docker-deploy/
+
+# MSTest test Results
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+
+# NUnit
+*.VisualState.xml
+TestResult.xml
+nunit-*.xml
+
+# Build Results of an ATL Project
+[Dd]ebugPS/
+[Rr]eleasePS/
+dlldata.c
+
+# BenchmarkDotNet artifacts
+BenchmarkDotNet.Artifacts/
+
+# FakeItEasy
+_FakeItEasy/
+
+# Visual Studio profiler
+*.psess
+*.vsp
+*.vspx
+*.sap
+
+# TFS 2012 Local Workspace
+$tf/
+
+# Guidance Automation Toolkit
+*.gpState
+
+# TeamCity
+TeamCitySettings.xml
+
+# DotCover
+.dotCover
+.idea/.dotCover
+*.dotCover
+
+# AxoCover
+.axoCover/*
+!.axoCover/settings.json
+
+# Coverlet
+coverage*.json
+coverage*.xml
+coverage*.info
+
+# Visual Studio code coverage
+*.coverage
+*.coveragexml
+
+# MFractors (Xamarin productivity tool)
+.mfractor/
+
+# Local History for Visual Studio
+.localhistory/
+
+# Node.js
+node_modules/
+yarn.lock
+pnpm-lock.yaml
+package-lock.json
+
+# Others
+*.jfm
+*.tlog
+*.vspscc
+*.vssscc
+*.orig
+*.rej
+*.swp
+*.swo
+*.trace
+*.vshost.exe*
+~$*
+*.tmp
+
+# Windows image file caches
+Thumbs.db
+ehthumbs.db
+
+# Folder config file
+Desktop.ini
+
+# Windows Installer files
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Python virtual environments
+.venv/
+
+# JetBrains local history
+.idea/.idea.Workspace/
